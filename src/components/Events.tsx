@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Cake, GlassWater, Heart, Users } from "lucide-react";
 import { images } from "@/data/site";
-import { ImageReveal, Reveal } from "./Reveal";
+import { Reveal } from "./Reveal";
 import Button from "./Button";
 
 const occasions = [
@@ -16,7 +16,7 @@ export default function Events() {
     <section className="relative overflow-hidden px-5 py-28 sm:px-8 sm:py-40">
       <div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-2 lg:gap-24">
         <div className="relative">
-          <ImageReveal className="relative aspect-[4/5] overflow-hidden rounded-[2rem]">
+          <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem]">
             <Image
               src={images.events}
               alt="A warmly lit bar, set for the evening"
@@ -25,7 +25,7 @@ export default function Events() {
               className="object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-transparent" />
-          </ImageReveal>
+          </div>
           <Reveal delay={0.5} className="absolute -bottom-6 right-4 sm:-right-6">
             <div className="glass max-w-[15rem] rounded-2xl p-5 backdrop-blur-xl">
               <p className="font-display text-xl italic text-amber">Every table has a story.</p>
