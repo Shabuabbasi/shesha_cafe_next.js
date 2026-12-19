@@ -14,9 +14,9 @@ export const brand = {
   tagline: "Where the Night Feels Different.",
   support: "Premium Shisha • Food • Coffee • Good Vibes",
   // Placeholder contact links for the demo
-  whatsapp: "https://wa.me/920000000000",
-  instagram: "https://instagram.com/",
-  facebook: "https://facebook.com/",
+  whatsapp: "https://wa.me/923118916957",
+  instagram: "https://www.instagram.com/salahudin2025?cnvx=MWZjbW10dzB0bTZxNw==",
+  facebook: "https://www.facebook.com/share/1eZWLPw86b/",
   directions: "https://www.google.com/maps/search/?api=1&query=I-8+Islamabad",
 };
 
